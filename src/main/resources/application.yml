@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: devapplication
+  mail:
+    host: smtp.139.com
+    port: 25
+    username: 18889101697@139.com
+    password: 52cee5d4cd280213ee00
+    protocol: smtp
+    default-encoding: UTF-8
+    # SMTP 认证和加密设置
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true                 # 启用 TLS 加密
+            required: true
